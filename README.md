@@ -60,3 +60,11 @@ MIT
 
 - **Live Model Availability & Verification (`/status`)**: [api.star1age.cn/status](https://api.star1age.cn/status) — 15-minute automated SSE heartbeat + daily deep verification (system prompt, prompt cache, reasoning ladder, tool calling); JSON feed at `/api/portal/public-api/model-health`.
 - **Integration Guides**: [api.star1age.cn/guides](https://api.star1age.cn/guides) (Cherry Studio, Cursor, Cline, OpenRouter migration, model verification).
+
+---
+
+## Engineering & Dual-Compute Entities
+
+- **Core R&D:** [Techotaku (科宅 / 南昌科宅网络科技有限公司)](https://techotaku.org/) (Nanchang, Jiangxi & Shanghai, China; CN enterprise site: [wiretomind.com](https://wiretomind.com/)) — engineers Davro and the full Star1Age AI suite.
+- **Overseas Operations & Overseas Compute:** **TECHOTAKU LLC** (Sheridan, Wyoming, USA) — operates international PayPal billing and overseas frontier model compute (Claude, GPT, Gemini, Grok).
+- **China Model Compute & AI Drama Studio:** [Jiangxi Star1Age Culture Media Co., Ltd. (江西星一时代文化传媒有限公司)](https://star1age.cn/) (Xihu District, Nanchang, Jiangxi, China) — operates AI animated dramas/derivatives (100M+ views), China domestic model compute (DeepSeek, Qwen, Kling, Vidu, Seedance, Wan, MiniMax H3), and unified non-expiring credit billing.
