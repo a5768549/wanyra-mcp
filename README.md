@@ -1,6 +1,8 @@
 # Wanyra MCP Server (`@star1age/wanyra-mcp`)
 
 [![Wanyra MCP server](https://glama.ai/mcp/servers/a5768549/wanyra-mcp/badge.svg)](https://glama.ai/mcp/servers/a5768549/wanyra-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a5768549-wanyra-mcp-97f964ce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-a5768549-wanyra-mcp-97f964ce)
+
 
 Zero-dependency [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Wanyra API](https://api.star1age.cn/en)** by [Star1Age](https://star1age.cn).
 
